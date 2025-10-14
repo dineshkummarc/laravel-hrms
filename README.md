@@ -2,7 +2,6 @@
 
 This is an web application for managing human resources in a company. It was built using Laravel 8.
 <br>
-<br>
 The application was a requirement for my college "On the Job Training" studies in a company that I've worked for.
 
 ## Steps to run this application:
