@@ -1,4 +1,4 @@
-# Human Resource Management System
+# HRMS - Human Resource Management System
 
 This is an web application for managing human resources in a company. It was built using Laravel 8.
 <br>
